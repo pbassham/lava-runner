@@ -1,0 +1,35 @@
+{
+  "$comment": "Copy this file to lava-runner.config.json and fill in real values. Never commit the real file. Env vars LAVA_ROCK_URL / LAVA_API_KEY / LAVA_INSTANCE override these.",
+
+  "defaultInstance": "dev",
+  "allowProduction": false,
+
+  "instances": {
+    "dev": {
+      "rootUrl": "https://rock-dev.example.org",
+      "apiKey": "REPLACE_WITH_DEV_REST_KEY",
+      "isProduction": false
+    },
+    "prod": {
+      "rootUrl": "https://rock.ccbcfamily.org",
+      "apiKey": "REPLACE_WITH_PROD_REST_KEY",
+      "isProduction": true
+    }
+  },
+
+  "endpoint": "/api/Lava/RenderTemplate",
+
+  "request": {
+    "lavaToPrepend": "",
+    "lavaToAppend": ""
+  },
+
+  "preview": {
+    "themeCss": "/Themes/Rock/Styles/theme.css",
+    "fontAwesomeCdnUrl": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css",
+    "chartjsScriptUrl": "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.1/Chart.bundle.min.js",
+    "headContent": "",
+    "startBody": "",
+    "endBody": ""
+  }
+}

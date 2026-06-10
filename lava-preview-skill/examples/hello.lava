@@ -1,0 +1,10 @@
+{[ panel title:'Lava Preview Check' icon:'fa fa-flask' ]}
+  <p>Render OK at {{ 'Now' | Date:'dddd, MMMM d, yyyy h:mm:ss tt' }}</p>
+
+  {% assign items = 'apples,oranges,pears' | Split:',' %}
+  <ul>
+    {% for item in items %}
+      <li>{{ forloop.index }}. {{ item | Capitalize }}</li>
+    {% endfor %}
+  </ul>
+{[ endpanel ]}

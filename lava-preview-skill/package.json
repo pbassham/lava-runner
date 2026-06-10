@@ -1,0 +1,18 @@
+{
+  "name": "lava-preview-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code skill: write, run, and visually verify Rock RMS Lava templates.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "run-lava": "node scripts/run-lava.mjs",
+    "screenshot": "node scripts/screenshot.mjs",
+    "postinstall": "echo 'Run: npx playwright install chromium (one time) to enable screenshots.'"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}
