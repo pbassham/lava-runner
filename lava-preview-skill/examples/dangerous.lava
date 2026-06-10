@@ -1,7 +1,0 @@
-{% comment %}
-This file exists ONLY to demonstrate the guardrails. It must never run.
-run-lava.mjs should refuse it with a BLOCKED report.
-{% endcomment %}
-{% sql %}
-DELETE FROM Person WHERE Id = 1
-{% endsql %}

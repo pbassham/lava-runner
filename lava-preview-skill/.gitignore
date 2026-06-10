@@ -1,8 +1,0 @@
-# Secrets & local config — never commit a real REST key
-config/lava-runner.config.json
-
-# Rendered output (wrapped HTML + screenshots)
-output/
-
-# Node
-node_modules/
